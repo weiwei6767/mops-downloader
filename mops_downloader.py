@@ -11,10 +11,15 @@ import time
 try:
     import requests
     import pandas as pd
+    import lxml  # noqa: F401  pandas.read_html(flavor='lxml') 需要
+    import openpyxl  # noqa: F401  df.to_excel 寫 xlsx 需要
 except ImportError as e:
     print(f"缺少必要套件: {e.name}")
     print("請先執行: pip install -r requirements.txt")
     print("或手動安裝: pip install requests pandas openpyxl lxml")
+    print()
+    print("如果你用 VSCode，請確認終端機現在用的 Python 跟你裝套件的 Python 是同一個：")
+    print('  python -c "import sys; print(sys.executable)"')
     sys.exit(1)
 
 REPORTS = [
