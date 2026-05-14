@@ -1,6 +1,11 @@
 # MOPS 合併財報下載器
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+
 從台灣公開資訊觀測站 (MOPS) 抓取指定上市櫃公司的四大合併財務報表，輸出 `.txt` (Tab 分隔) 和 `.xlsx` 兩種格式。
+
+GitHub: <https://github.com/weiwei6767/mops-downloader>
 
 ## 抓取內容
 
@@ -19,10 +24,16 @@
 ## 安裝步驟
 
 ```bash
-# 1. 進入專案資料夾
-cd mops_downloader_share
+# 0. 從 GitHub 取得程式碼 (擇一)
+# 方法 A：git clone
+git clone https://github.com/weiwei6767/mops-downloader.git
+cd mops-downloader
 
-# 2. (建議) 建立虛擬環境
+# 方法 B：直接下載 zip
+#   到 https://github.com/weiwei6767/mops-downloader
+#   點綠色「Code」→「Download ZIP」，解壓縮後 cd 進去
+
+# 1. (建議) 建立虛擬環境
 python -m venv .venv
 
 # Windows 啟動虛擬環境
@@ -30,7 +41,7 @@ python -m venv .venv
 # macOS / Linux 啟動虛擬環境
 source .venv/bin/activate
 
-# 3. 安裝套件
+# 2. 安裝套件
 pip install -r requirements.txt
 ```
 
@@ -86,3 +97,7 @@ A: 不要直接雙擊 .txt 開到 Excel，請改用 `.xlsx` 那個檔，或在 E
 公開資訊觀測站 MOPS：https://mops.twse.com.tw/mops/#/web/home
 
 僅供個人學習研究使用，請勿用於商業用途或對伺服器造成大量請求。
+
+## 授權
+
+本專案採用 [MIT License](LICENSE)，可自由使用、修改、散布。
